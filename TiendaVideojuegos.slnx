@@ -1,0 +1,32 @@
+<Solution>
+  <Folder Name="/TiendaVideojuegosWEB/">
+    <File Path="TiendaVideojuegosWEB/.gitignore" />
+    <File Path="TiendaVideojuegosWEB/eslint.config.js" />
+    <File Path="TiendaVideojuegosWEB/index.html" />
+    <File Path="TiendaVideojuegosWEB/package-lock.json" />
+    <File Path="TiendaVideojuegosWEB/package.json" />
+    <File Path="TiendaVideojuegosWEB/README.md" />
+    <File Path="TiendaVideojuegosWEB/vite.config.js" />
+  </Folder>
+  <Folder Name="/TiendaVideojuegosWEB/src/">
+    <File Path="TiendaVideojuegosWEB/src/App.css" />
+    <File Path="TiendaVideojuegosWEB/src/App.jsx" />
+    <File Path="TiendaVideojuegosWEB/src/index.css" />
+    <File Path="TiendaVideojuegosWEB/src/main.jsx" />
+    <File Path="TiendaVideojuegosWEB/src/pages/Juegos.jsx" />
+    <File Path="TiendaVideojuegosWEB/src/pages/Pedidos.jsx" />
+  </Folder>
+  <Folder Name="/TiendaVideojuegosWEB/src/assets/">
+    <File Path="TiendaVideojuegosWEB/src/assets/hero.png" />
+    <File Path="TiendaVideojuegosWEB/src/assets/react.svg" />
+    <File Path="TiendaVideojuegosWEB/src/assets/vite.svg" />
+  </Folder>
+  <Folder Name="/TiendaVideojuegosWEB/src/pages/">
+    <File Path="TiendaVideojuegosWEB/src/pages/Juegos.jsx" />
+    <File Path="TiendaVideojuegosWEB/src/pages/Pedidos.jsx" />
+  </Folder>
+  <Folder Name="/TiendaVideojuegosWEB/src/services/">
+    <File Path="api.js" />
+  </Folder>
+  <Project Path="TiendaVideojuegosAPI/TiendaVideojuegosAPI.csproj" />
+</Solution>

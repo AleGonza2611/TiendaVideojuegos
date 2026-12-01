@@ -1,0 +1,46 @@
+
+@TiendaVideojuegosAPI_HostAddress = https://localhost:7227
+
+### Obtener todos los juegos
+GET {{TiendaVideojuegosAPI_HostAddress}}/api/juegos
+Accept: application/json
+
+###
+
+### Obtener un juego por ID
+GET {{TiendaVideojuegosAPI_HostAddress}}/api/juegos/1
+Accept: application/json
+
+###
+
+### Crear un juego
+POST {{TiendaVideojuegosAPI_HostAddress}}/api/juegos
+Content-Type: application/json
+
+{
+  "nombre": "Minecraft",
+  "plataforma": "PC",
+  "genero": "Sandbox",
+  "precio": 25.00,
+  "stock": 10
+}
+
+###
+
+### Actualizar un juego
+PUT {{TiendaVideojuegosAPI_HostAddress}}/api/juegos/1
+Content-Type: application/json
+
+{
+  "nombre": "Minecraft Deluxe",
+  "plataforma": "PC",
+  "genero": "Sandbox",
+  "precio": 35.00,
+  "stock": 15
+}
+
+###
+
+### Eliminar un juego
+DELETE {{TiendaVideojuegosAPI_HostAddress}}/api/juegos/1
+Accept: application/json
